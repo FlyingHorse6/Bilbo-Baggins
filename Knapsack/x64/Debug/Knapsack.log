@@ -1,0 +1,82 @@
+﻿  Knapsack.cpp
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(12,13): error C2065: 'vector': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(12,20): error C2062: type 'int' unexpected
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(13,1): error C2143: syntax error: missing ';' before '{'
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(13,1): error C2447: '{': missing function header (old-style formal list?)
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(93,17): error C2065: 'Item': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(93,10): error C2923: 'std::vector': 'Item' is not a valid template type argument for parameter '_Ty'
+      C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(93,17):
+      see declaration of 'Item'
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(93,10): error C2976: 'std::vector': too few template arguments
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(442,7):
+      see declaration of 'std::vector'
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(93,31): error C2514: 'std::vector': class template cannot be constructed
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\vector(442,7):
+      see declaration of 'std::vector'
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(98,10): error C2039: 'uni_dist': is not a member of 'std'
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\random(47,1):
+      see declaration of 'std'
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(98,10): error C2065: 'uni_dist': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(98,19): error C2059: syntax error: '>'
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(99,25): error C2065: 'items': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(101,30): error C3861: 'dist': identifier not found
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(103,12): error C2440: 'return': cannot convert from 'std::vector<int,std::allocator<int>>' to 'int'
+      C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(103,12):
+      No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(106,35): error C2371: 'poblacion': redefinition; different basic types
+      C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(86,9):
+      see declaration of 'poblacion'
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(109,29): error C3861: 'generateChromosome': identifier not found
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(121,36): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(121,17): error C2064: term does not evaluate to a function taking 1 arguments
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(121,65): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(121,41): error C2064: term does not evaluate to a function taking 1 arguments
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(126,47): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(129,9): error C2065: 'vector': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(129,16): error C2062: type 'int' unexpected
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(134,9): error C2143: syntax error: missing ';' before '{'
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(135,13): error C2065: 'uni_int': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(135,21): error C2059: syntax error: '>'
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(137,21): error C3861: 'dist': identifier not found
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(138,21): error C3861: 'dist': identifier not found
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(140,25): error C2065: 'population': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(140,17): error C2064: term does not evaluate to a function taking 1 arguments
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(140,50): error C2065: 'population': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(140,42): error C2064: term does not evaluate to a function taking 1 arguments
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(141,24): error C2065: 'population': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(143,20): error C2065: 'population': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(147,26): error C2601: 'crossover': local function definitions are illegal
+      C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(113,44):
+      this line contains a '{' which has not yet been matched
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(171,36): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(171,17): error C2064: term does not evaluate to a function taking 1 arguments
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(171,68): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(171,41): error C2064: term does not evaluate to a function taking 1 arguments
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(183,29): error C2065: 'items': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(184,36): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(187,29): error C2065: 'items': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(188,28): error C2065: 'items': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(208,26): error C2143: syntax error: missing ')' before ';'
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(209,26): error C2374: 'gen': redefinition; multiple initialization
+      C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(203,22):
+      see declaration of 'gen'
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(209,26): error C2086: 'std::mt19937 gen': redefinition
+      C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(203,22):
+      see declaration of 'gen'
+  
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(210,13): error C2059: syntax error: ')'
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(217,36): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(217,17): error C2064: term does not evaluate to a function taking 1 arguments
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(217,60): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(217,41): error C2064: term does not evaluate to a function taking 1 arguments
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(218,24): error C2065: 'blacion': undeclared identifier
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(220,31): error C2109: subscript requires array or pointer type
+C:\Users\MINNIE2\Desktop\New folder\Knapsack\Knapsack.cpp(84,1): error C1075: '{': no matching token found
