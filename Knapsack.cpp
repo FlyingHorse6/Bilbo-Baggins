@@ -82,7 +82,7 @@ void mutation(std::vector<int>& chromosome, std::mt19937 & gen) {
 
 int main()
 {
-    int capacity = 10;
+    int capacidad = 10;
     int poblacion = 10;
     int generaciones = 50;
 
@@ -123,14 +123,16 @@ int main()
                 bestie = i;
             }
         }
+
+  
         n_poblacion.push_back(poblacion[bestie]);
+
+        //Nuevos cromosomas???????????
 
         //Selección
         vector<int> padres
-        (
-            vector<vector<int>> &poblacion,
-            mt19937 & gen
-        )
+        ( vector<vector<int>> &poblacion, mt19937 & gen )
+
         {
             uni_int<> dist(0, pop_size - 1);
 
